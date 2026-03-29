@@ -15,3 +15,14 @@ print(f"Priority Score for Physics: {physics_priority}")
 
 history_priority = get_priority("History", 12, 4)
 print(f"Priority Score for History: {history_priority}")
+
+def get_advice(score):
+    if score > 1.5:
+        return "CRITICAL: Start studying immediately!"
+    elif score > 0.8:
+        return "IMPORTANT: Review this soon."
+    else:
+        return "MODERATE: You have time, but don't forget it."
+
+print(f"Advice for Physics: {get_advice(physics_priority)}")
+print(f"Advice for History: {get_advice(history_priority)}")
